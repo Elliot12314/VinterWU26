@@ -1,1 +1,62 @@
 /* Här skrivs all din CSS */
+
+#wrapper{
+    display: grid;
+    height:100vh;
+    grid-template-columns: 10% 20% 40% 30%;
+    grid-template-rows:10% 80% 10%;
+    grid-template-areas: 
+    'hd hd hd hd'
+    'as mn mn mn'
+    'ft ft ft ft'
+}
+
+header{
+    grid-area: hd;
+    background-color: aquamarine;
+}
+
+aside{
+    grid-area: as;
+    background-color: rgb(109, 109, 239);
+}
+
+main{
+    grid-area: mn;
+    background-color: rgb(106, 129, 212);
+}
+
+footer{
+    grid-area: ft;
+    background-color: rgb(133, 186, 255);
+}
+
+            *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        body {
+            background-color: blueviolet;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+        }
+        .card {
+            background-color: aliceblue; 
+            width: 220px;   
+            height: 400px;
+            margin: 10px;
+        }
+        .card-image {
+            background-color: aqua;
+            height: 150px;
+            margin-bottom: 15px;
+        }
+        .car-1{
+            background-image: url(https://i.scdn.co/image/ab67616d0000b273b61c7c28b7e29515c3d0a257);
+        }
+            
+ 
+
